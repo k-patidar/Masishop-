@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Collection | AK Creation</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        Free Shipping on Orders Above ₹5000 | Order via WhatsApp: +91 97551 07761
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AK <span>Creation</span></a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop Collection</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn-primary" style="padding: 8px 20px; color: white;">Order Now</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero"
+        style="height: 40vh; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/hero_main.png'); background-position: center;">
+        <h1>Exquisite Collection</h1>
+        <p>Browse our handpicked range of traditional and contemporary sarees.</p>
+    </section>
+
+    <!-- Filters/Categories (Simple Tabs) -->
+    <div style="text-align: center; margin: 40px 0;">
+        <button class="btn btn-primary" style="margin: 5px;">All</button>
+        <button class="btn btn-secondary"
+            style="margin: 5px; color: var(--dark-brown); border-color: var(--dark-brown);">Banarasi</button>
+        <button class="btn btn-secondary"
+            style="margin: 5px; color: var(--dark-brown); border-color: var(--dark-brown);">Kanjivaram</button>
+        <button class="btn btn-secondary"
+            style="margin: 5px; color: var(--dark-brown); border-color: var(--dark-brown);">Chiffon</button>
+        <button class="btn btn-secondary"
+            style="margin: 5px; color: var(--dark-brown); border-color: var(--dark-brown);">Party Wear</button>
+    </div>
+
+    <!-- Shop Grid -->
+    <section class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+            <div class="product-img"><img src="images/prod_blue_banarasi.png" alt="Royal Blue Banarasi"></div>
+            <div class="product-info">
+                <h3>Royal Blue Banarasi</h3>
+                <p>₹4,500</p>
+                <a href="product.html?id=1" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+            </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="product-card">
+            <div class="product-img"><img src="images/prod_red_silk.png" alt="Red Kanjivaram Silk"></div>
+            <div class="product-info">
+                <h3>Red Kanjivaram Silk</h3>
+                <p>₹6,200</p>
+                <a href="product.html?id=2" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+            </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="product-card">
+            <div class="product-img"><img src="images/prod_floral.png" alt="Floral Chiffon"></div>
+            <div class="product-info">
+                <h3>Floral Chiffon</h3>
+                <p>₹1,800</p>
+                <a href="product.html?id=3" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+            </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="product-card">
+            <div class="product-img"><img src="images/prod_party_seq.png" alt="Designer Party Wear"></div>
+            <div class="product-info">
+                <h3>Designer Party Wear</h3>
+                <p>₹3,500</p>
+                <a href="product.html?id=4" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+            </div>
+        </div>
+        <!-- Product 5 -->
+        <div class="product-card">
+            <div class="product-img"><img src="images/prod_cotton.jpg" alt="Pure Cotton"></div>
+            <div class="product-info">
+                <h3>Pure Cotton Handloom</h3>
+                <p>₹1,200</p>
+                <a href="product.html?id=5" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+            </div>
+        </div>
+        <!-- Product 6 -->
+        <div class="product-card">
+            <div class="product-img"><img src="images/prod_bridal.png" alt="Golden Bridal"></div>
+            <div class="product-info">
+                <h3>Golden Bridal Special</h3>
+                <p>₹8,500</p>
+                <a href="product.html?id=6" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+            </div>
+        </div>
+        <!-- Product 7 -->
+        <div class="product-card">
+            <div class="product-img"><img src="images/prod_yellow.png" alt="Festive Yellow"></div>
+            <div class="product-info">
+                <h3>Festive Yellow Silk</h3>
+                <p>₹5,500</p>
+                <a href="product.html?id=7" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+            </div>
+        </div>
+        <!-- Product 8 -->
+        <div class="product-card">
+            <div class="product-img"><img src="images/prod_green.png" alt="Emerald Green"></div>
+            <div class="product-info">
+                <h3>Emerald Green Classic</h3>
+                <p>₹4,200</p>
+                <a href="product.html?id=8" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>AK Creation</h3>
+                <p>Your one-stop destination for premium Indian sarees.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © AK Creation. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919755107761?text=Hello AK Creation, I want to order a saree." class="floating-whatsapp"
+        target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

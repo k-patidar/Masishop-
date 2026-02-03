@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | AK Creation</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .service-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary-gold);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AK <span>Creation</span></a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop Collection</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn-primary" style="padding: 8px 20px; color: white;">Order Now</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 40vh;">
+        <h1>Our Services</h1>
+        <p>Beyond just selling sarees, we offer a complete ethnic experience.</p>
+    </section>
+
+    <section class="categories-grid" style="margin-top: 60px;">
+        <div class="service-card">
+            <i class="fas fa-drafting-compass service-icon"></i>
+            <h3>Custom Saree Orders</h3>
+            <p>Tell us your design, fabric, and color preferences, and we will source or create the perfect saree for
+                you.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-ring service-icon"></i>
+            <h3>Bridal Collection</h3>
+            <p>Exclusive bridal consultations. We help brides find their dream outfit with matching accessories
+                suggestions.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-boxes service-icon"></i>
+            <h3>Bulk Orders</h3>
+            <p>Special pricing and customization for weddings, events, and corporate gifting. Wholesale inquiries
+                welcome.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-shipping-fast service-icon"></i>
+            <h3>Pan India Delivery</h3>
+            <p>We ensure your saree reaches you safely and quickly, anywhere in India, with secure packaging.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>Copyright © AK Creation. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919755107761?text=Hello AK Creation, I want to inquire about your services."
+        class="floating-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="script.js"></script>
+</body>
+
+</html>

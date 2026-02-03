@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | AK Creation</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .about-content p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-top: 30px;
+            color: var(--primary-gold);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AK <span>Creation</span></a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop Collection</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn-primary" style="padding: 8px 20px; color: white;">Order Now</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 40vh;">
+        <h1>Our Story</h1>
+        <p>Weaving traditions into modern elegance.</p>
+    </section>
+
+    <div class="about-content">
+        <h2>Welcome to AK Creation</h2>
+        <div class="divider" style="margin: 10px auto 30px; width: 60px; height: 3px; background: var(--primary-gold);">
+        </div>
+        <p>
+            At AK Creation, we believe that a saree is not just a piece of cloth—it is an emotion, a legacy, and a work
+            of art.
+            Located in the heart of Indore, we have been serving our customers with the finest collection of Indian
+            ethnic wear.
+            From the rich heritage of Banarasi silk to the vibrant hues of Kanjivaram and the breeziness of Chiffon, our
+            collection represents the diversity of Indian culture.
+        </p>
+        <p>
+            Our mission is to bring high-quality, authentic sarees directly from weavers to your wardrobe at affordable
+            prices.
+            Whether you are a bride-to-be, attending a festival, or looking for elegant daily wear, we have something
+            special for you.
+        </p>
+        <p>
+            We pride ourselves on our customer service and the trust we have built over the years. Join us in
+            celebrating the timeless beauty of the Saree.
+        </p>
+
+        <div class="signature">AK Creation Team</div>
+    </div>
+
+    <section class="trust-badges">
+        <div class="badge-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Visit Our Store</h3>
+            <p>60 Feet Road, Geetanjali Residency,<br>Airport Road, Indore (M.P.)</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>Copyright © AK Creation. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919755107761?text=Hello AK Creation, I want to know more about your shop."
+        class="floating-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | AK Creation</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .product-detail-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pd-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .pd-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .pd-info h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .pd-price {
+            font-size: 2rem;
+            color: var(--primary-gold);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .pd-meta {
+            margin-bottom: 30px;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+            padding: 20px 0;
+        }
+
+        .pd-meta p {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .pd-meta span {
+            font-weight: 600;
+            color: var(--dark-brown);
+            width: 100px;
+            display: inline-block;
+        }
+
+        .pd-desc {
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AK <span>Creation</span></a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop Collection</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn-primary" style="padding: 8px 20px; color: white;">Order Now</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Product Detail -->
+    <div class="product-detail-container">
+        <div class="pd-image">
+            <img id="product-img" src="images/hero_saree.jpg" alt="Product Image"> <!-- Placeholder, JS will update -->
+        </div>
+        <div class="pd-info">
+            <h1 id="product-name">Product Name</h1>
+            <p class="pd-price" id="product-price">₹0</p>
+
+            <p class="pd-desc" id="product-desc">
+                Loading product details...
+            </p>
+
+            <div class="pd-meta">
+                <p><span>Fabric:</span> <label id="product-fabric">-</label></p>
+                <p><span>Work:</span> <label id="product-work">-</label></p>
+                <p><span>Category:</span> <label id="product-category">-</label></p>
+                <p><span>Occasion:</span> Wedding / Party / Festive</p>
+            </div>
+
+            <a id="whatsapp-order-btn" href="#" class="btn btn-primary"
+                style="width: 100%; text-align: center; padding: 15px;">
+                <i class="fab fa-whatsapp"></i> Order This Saree
+            </a>
+            <p style="margin-top: 10px; font-size: 0.9rem; color: #777; text-align: center;">
+                <i class="fas fa-check-circle"></i> Quality Checked | <i class="fas fa-truck"></i> Fast Delivery
+            </p>
+        </div>
+    </div>
+
+    <!-- Related (Static for now) -->
+    <section class="featured-products">
+        <div class="section-title">
+            <h2>You May Also Like</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-img"><img src="images/saree2.jpg" alt="Saree"></div>
+                <div class="product-info">
+                    <h3>Red Kanjivaram Silk</h3>
+                    <p>₹6,200</p>
+                    <a href="product.html?id=2" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img"><img src="images/saree3.jpg" alt="Saree"></div>
+                <div class="product-info">
+                    <h3>Floral Chiffon</h3>
+                    <p>₹1,800</p>
+                    <a href="product.html?id=3" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img"><img src="images/saree4.jpg" alt="Saree"></div>
+                <div class="product-info">
+                    <h3>Designer Party Wear</h3>
+                    <p>₹3,500</p>
+                    <a href="product.html?id=4" class="btn-primary" style="padding: 5px 15px;">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>Copyright © AK Creation. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919755107761?text=Hello AK Creation, I want to order a saree." class="floating-whatsapp"
+        target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
